@@ -1,0 +1,25 @@
+body {
+    background: linear-gradient(to right,
+            yellow,
+            #009966 20%,
+            purple);
+}
+
+.a3 {
+    display: flex;
+    justify-content: center;
+
+}
+
+ul {
+    list-style: none;
+}
+a{
+    color: aliceblue;
+    font-size: 2rem;
+    text-decoration: none;
+}
+a:hover{
+    color: brown;
+    border-bottom: 5px #0040ff solid;
+}

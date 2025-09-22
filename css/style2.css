@@ -1,0 +1,22 @@
+body {
+    background-image: linear-gradient(to top right, red, blue);
+    height: 1100px;
+}
+
+.a3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1:hover {
+    color: aliceblue;
+}
+
+h1 {
+    color: aquamarine;
+}
+
+a {
+    font-size: 3rem;
+}
